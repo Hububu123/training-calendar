@@ -1,10 +1,10 @@
 {
-  "month": "2026-11-16..2026-11-29",
-  "goal": "A controlled training block around a half marathon, followed by recovery and light strength training.",
+  "month": "2026-11-28..2026-12-25",
+  "goal": "Build bench strength and muscle while maintaining comfortable running, with recovery-led progression.",
   "days": [
     {
-      "date": "2026-11-16",
-      "title": "Upper B — Light Session",
+      "date": "2026-11-28",
+      "title": "Upper A — Controlled Session",
       "category": "gym",
       "run_km": 0,
       "macros": {
@@ -19,332 +19,7 @@
         "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
         "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
         "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
-        "Progression: Keep the listed loads as starting caps for this block. Reduce load or sets to stay at RPE 5–6; increase only after every set is comfortable and recovery is normal the next day, using the smallest available increment. Never make up missed work.",
-        "Pull-ups: 2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6.",
-        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
-        "Bench press: 2 x 5; RPE 5–6. · Planned load: 60 kg",
-        "Dumbbell shoulder press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
-        "Face pulls: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 18 kg",
-        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg",
-        "Tricep pulldown: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 20 kg"
-      ],
-      "exercise_targets": [
-        {
-          "name": "Pull-ups",
-          "planned_kg": "",
-          "instructions": "2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6."
-        },
-        {
-          "name": "Chest-supported row",
-          "planned_kg": "30",
-          "instructions": "2 x 8; RPE 5–6."
-        },
-        {
-          "name": "Bench press",
-          "planned_kg": "60",
-          "instructions": "2 x 5; RPE 5–6."
-        },
-        {
-          "name": "Dumbbell shoulder press",
-          "planned_kg": "16",
-          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
-        },
-        {
-          "name": "Face pulls",
-          "planned_kg": "18",
-          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
-        },
-        {
-          "name": "Hammer curls",
-          "planned_kg": "12",
-          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
-        },
-        {
-          "name": "Tricep pulldown",
-          "planned_kg": "20",
-          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
-        }
-      ],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "title": "Lower B — Light Core Emphasis",
-      "category": "gym",
-      "run_km": 0,
-      "macros": {
-        "calories": 3500,
-        "protein_g": 180,
-        "carbs_g": 505,
-        "fat_g": 100
-      },
-      "description": [
-        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
-        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
-        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
-        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
-        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
-        "Progression: Keep the listed loads as starting caps for this block. Reduce load or sets to stay at RPE 5–6; increase only after every set is comfortable and recovery is normal the next day, using the smallest available increment. Never make up missed work. Prior-month recovery feedback: stop the session if readiness worsens.",
-        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. · Planned load: 45 kg",
-        "Seated hamstring curl: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 25 kg",
-        "Weighted sit-ups: 2 x 10; hold the listed weight; RPE 5–6. · Planned load: 6 kg",
-        "Pallof press: 2 x 10 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
-        "Front plank: 2 x 20–30 seconds at bodyweight, no added weight.",
-        "Side plank: 1 x 20 seconds per side at bodyweight."
-      ],
-      "exercise_targets": [
-        {
-          "name": "Hack squat",
-          "planned_kg": "45",
-          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6."
-        },
-        {
-          "name": "Seated hamstring curl",
-          "planned_kg": "25",
-          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
-        },
-        {
-          "name": "Weighted sit-ups",
-          "planned_kg": "6",
-          "instructions": "2 x 10; hold the listed weight; RPE 5–6."
-        },
-        {
-          "name": "Pallof press",
-          "planned_kg": "8",
-          "instructions": "2 x 10 per side; RPE 5–6; use a lighter increment if needed."
-        },
-        {
-          "name": "Front plank",
-          "planned_kg": "",
-          "instructions": "2 x 20–30 seconds at bodyweight, no added weight."
-        },
-        {
-          "name": "Side plank",
-          "planned_kg": "",
-          "instructions": "1 x 20 seconds per side at bodyweight."
-        }
-      ],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "title": "Easy Run + Light Core",
-      "category": "easy_run",
-      "run_km": 3,
-      "macros": {
-        "calories": 3400,
-        "protein_g": 165,
-        "carbs_g": 485,
-        "fat_g": 95
-      },
-      "description": [
-        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
-        "Run: Up to 3 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless; go slower, use walk breaks or finish early as needed. No intervals, hills or sprints.",
-        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
-        "Optional core afterward: 1 x 20 seconds front plank and 1 x 10 gentle banded flutter kicks per side with a light band. Keep it easy and omit if tired.",
-        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
-        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
-        "Progression: Do not chase distance or pace this fortnight. Extend only when easy running and next-day recovery feel normal."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "title": "Rest + Optional Mobility",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Optional: 5–10 minutes of comfortable cat-cow, open-book rotations and ankle rocks. No stretching into pain.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "title": "Light Home Mobility",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Home session: 10–15 minutes maximum, RPE 2–3. No equipment required.",
-        "Complete 1–2 easy rounds: cat-cow 6 repetitions; open-book rotations 5 per side; ankle rocks 8 per side; optional easy incline push-ups 5 repetitions. Rest freely and stop well before fatigue.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Rest",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Rest today. Optional short easy walk or 5 minutes of comfortable mobility. No strength work or plyometrics.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Half Marathon — Controlled Effort",
-      "category": "race",
-      "run_km": 21.0975,
-      "macros": {
-        "calories": 3600,
-        "protein_g": 170,
-        "carbs_g": 550,
-        "fat_g": 100
-      },
-      "description": [
-        "Warm-up: 5–10 minutes of easy walking and gentle movement; no hard strides.",
-        "Participation is conditional: start only if the preceding easy exercise feels normal during, afterward and the following morning, and normal daily activity feels comfortable. Otherwise do not start.",
-        "Distance: 21.0975 km. No pace or finish-time target. Start conservatively at conversational effort; walk breaks are fine. Reduce distance or stop if effort stops being controlled.",
-        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
-        "Fueling: Use only familiar pre-run food and practiced race fuel. Drink according to thirst; do not experiment on the day.",
-        "Recovery: No additional workout or core today. Eat, drink and rest afterward; the next four days are recovery-focused."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "title": "Post-Event Recovery",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Optional: 10–20 minutes of relaxed walking only if comfortable. No running, gym or plyometrics.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Recovery + Optional Home Mobility",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Optional: 5–10 minutes of gentle cat-cow, open-book rotations and ankle mobility, without equipment. No gym or running.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Recovery Day",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Optional: Short comfortable walk and gentle mobility. No loaded leg training or running.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "title": "Rest",
-      "category": "recovery",
-      "run_km": 0,
-      "macros": {
-        "calories": 3150,
-        "protein_g": 165,
-        "carbs_g": 385,
-        "fat_g": 105
-      },
-      "description": [
-        "Warm-up: None required.",
-        "Rest today. Resume the following sessions only if normal daily movement is comfortable and energy has recovered. Otherwise keep resting and delay the remaining sequence.",
-        "Recovery: Rest is the main task. Gentle movement is optional; no catch-up training."
-      ],
-      "exercise_targets": [],
-      "adjustments": [
-        "Reduced for prior-month recovery feedback."
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Upper A — Light Session",
-      "category": "gym",
-      "run_km": 0,
-      "macros": {
-        "calories": 3350,
-        "protein_g": 175,
-        "carbs_g": 455,
-        "fat_g": 95
-      },
-      "description": [
-        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
-        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
-        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
-        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
-        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
-        "Progression: Keep the listed loads as starting caps for this block. Reduce load or sets to stay at RPE 5–6; increase only after every set is comfortable and recovery is normal the next day, using the smallest available increment. Never make up missed work.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
         "Bench press: 3 x 5; RPE 5–6. · Planned load: 60 kg",
         "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
         "Incline dumbbell press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 20 kg",
@@ -395,8 +70,8 @@
       ]
     },
     {
-      "date": "2026-11-28",
-      "title": "Lower A — Light Session",
+      "date": "2026-11-29",
+      "title": "Lower A — Legs + Core",
       "category": "gym",
       "run_km": 0,
       "macros": {
@@ -411,7 +86,7 @@
         "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
         "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
         "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
-        "Progression: Keep the listed loads as starting caps for this block. Reduce load or sets to stay at RPE 5–6; increase only after every set is comfortable and recovery is normal the next day, using the smallest available increment. Never make up missed work. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
         "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. Omit if legs are not comfortable. · Planned load: 45 kg",
         "Romanian deadlift: 2 x 8; RPE 5–6; comfortable range of motion. · Planned load: 60 kg",
         "Seated hamstring curl: 1 x 10; RPE 5–6; use the nearest lighter increment. · Planned load: 25 kg",
@@ -462,7 +137,7 @@
       ]
     },
     {
-      "date": "2026-11-29",
+      "date": "2026-11-30",
       "title": "Easy Run + Light Core",
       "category": "easy_run",
       "run_km": 3,
@@ -479,15 +154,956 @@
         "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
         "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
         "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
-        "Progression: Do not chase distance or pace this fortnight. Extend only when easy running and next-day recovery feel normal."
+        "Progression: Keep this run at 3 km while energy is low. After normal recovery from an easy run, add at most 1 km at a later exposure, up to 5 km; no hard running until usual energy has returned."
       ],
       "exercise_targets": [],
       "adjustments": [
         "Reduced for prior-month recovery feedback."
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Upper B — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Pull-ups: 2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6.",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Bench press: 2 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Dumbbell shoulder press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Face pulls: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 18 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg",
+        "Tricep pulldown: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 20 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Pull-ups",
+          "planned_kg": "",
+          "instructions": "2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "2 x 5; RPE 5–6."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Face pulls",
+          "planned_kg": "18",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Lower B — Core + Legs",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3500,
+        "protein_g": 180,
+        "carbs_g": 505,
+        "fat_g": 100
+      },
+      "description": [
+        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. · Planned load: 45 kg",
+        "Seated hamstring curl: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 25 kg",
+        "Weighted sit-ups: 2 x 10; hold the listed weight; RPE 5–6. · Planned load: 6 kg",
+        "Pallof press: 2 x 10 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
+        "Front plank: 2 x 20–30 seconds at bodyweight, no added weight.",
+        "Side plank: 1 x 20 seconds per side at bodyweight."
+      ],
+      "exercise_targets": [
+        {
+          "name": "Hack squat",
+          "planned_kg": "45",
+          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6."
+        },
+        {
+          "name": "Seated hamstring curl",
+          "planned_kg": "25",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Weighted sit-ups",
+          "planned_kg": "6",
+          "instructions": "2 x 10; hold the listed weight; RPE 5–6."
+        },
+        {
+          "name": "Pallof press",
+          "planned_kg": "8",
+          "instructions": "2 x 10 per side; RPE 5–6; use a lighter increment if needed."
+        },
+        {
+          "name": "Front plank",
+          "planned_kg": "",
+          "instructions": "2 x 20–30 seconds at bodyweight, no added weight."
+        },
+        {
+          "name": "Side plank",
+          "planned_kg": "",
+          "instructions": "1 x 20 seconds per side at bodyweight."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Mostly Easy Longer Run + Core",
+      "category": "long_run",
+      "run_km": 5,
+      "macros": {
+        "calories": 3600,
+        "protein_g": 170,
+        "carbs_g": 550,
+        "fat_g": 100
+      },
+      "description": [
+        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
+        "Run: Up to 5 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. Slow down, take walk breaks or shorten to 3 km when energy is low. No hard finish.",
+        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
+        "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
+        "Progression: Repeat 5 km until recovery is normal, then add at most 1 km to a later longer run, up to 8 km for this block. Do not chase pace or distance while tired."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Rest or Optional Easy Mobility",
+      "category": "recovery",
+      "run_km": 0,
+      "macros": {
+        "calories": 3150,
+        "protein_g": 165,
+        "carbs_g": 385,
+        "fat_g": 105
+      },
+      "description": [
+        "Warm-up: None required.",
+        "Rest is the priority. Optional 10–15 minutes of gentle cat-cow, open-book rotations, ankle mobility and relaxed stretching. Optional light band pull-aparts and flutter kicks, never to fatigue.",
+        "Recovery: Finish feeling fresher; no make-up training."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Upper A — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Bench press: 3 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Incline dumbbell press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 20 kg",
+        "Lat pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 45 kg",
+        "Dumbbell shoulder press: 1 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Tricep pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 20 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "3 x 5; RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Incline dumbbell press",
+          "planned_kg": "20",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Lat pulldown",
+          "planned_kg": "45",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "1 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Lower A — Legs + Core",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3500,
+        "protein_g": 180,
+        "carbs_g": 505,
+        "fat_g": 100
+      },
+      "description": [
+        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. Omit if legs are not comfortable. · Planned load: 45 kg",
+        "Romanian deadlift: 2 x 8; RPE 5–6; comfortable range of motion. · Planned load: 60 kg",
+        "Seated hamstring curl: 1 x 10; RPE 5–6; use the nearest lighter increment. · Planned load: 25 kg",
+        "Calf raises: 1 x 12; RPE 5–6; omit if calves or Achilles are not comfortable. · Planned load: 35 kg",
+        "Hyperextensions: 1 x 10 at bodyweight only; comfortable controlled range; omit if tiring.",
+        "Pallof press: 1 x 12 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
+        "Front plank: 1 x 20–30 seconds at bodyweight, no added weight."
+      ],
+      "exercise_targets": [
+        {
+          "name": "Hack squat",
+          "planned_kg": "45",
+          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6. Omit if legs are not comfortable."
+        },
+        {
+          "name": "Romanian deadlift",
+          "planned_kg": "60",
+          "instructions": "2 x 8; RPE 5–6; comfortable range of motion."
+        },
+        {
+          "name": "Seated hamstring curl",
+          "planned_kg": "25",
+          "instructions": "1 x 10; RPE 5–6; use the nearest lighter increment."
+        },
+        {
+          "name": "Calf raises",
+          "planned_kg": "35",
+          "instructions": "1 x 12; RPE 5–6; omit if calves or Achilles are not comfortable."
+        },
+        {
+          "name": "Hyperextensions",
+          "planned_kg": "",
+          "instructions": "1 x 10 at bodyweight only; comfortable controlled range; omit if tiring."
+        },
+        {
+          "name": "Pallof press",
+          "planned_kg": "8",
+          "instructions": "1 x 12 per side; RPE 5–6; use a lighter increment if needed."
+        },
+        {
+          "name": "Front plank",
+          "planned_kg": "",
+          "instructions": "1 x 20–30 seconds at bodyweight, no added weight."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Easy Run + Light Core",
+      "category": "easy_run",
+      "run_km": 3,
+      "macros": {
+        "calories": 3400,
+        "protein_g": 165,
+        "carbs_g": 485,
+        "fat_g": 95
+      },
+      "description": [
+        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
+        "Run: Up to 3 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless; go slower, use walk breaks or finish early as needed. No intervals, hills or sprints.",
+        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
+        "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
+        "Progression: Keep this run at 3 km while energy is low. After normal recovery from an easy run, add at most 1 km at a later exposure, up to 5 km; no hard running until usual energy has returned."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Upper B — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Pull-ups: 2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6.",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Bench press: 2 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Dumbbell shoulder press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Face pulls: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 18 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg",
+        "Tricep pulldown: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 20 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Pull-ups",
+          "planned_kg": "",
+          "instructions": "2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "2 x 5; RPE 5–6."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Face pulls",
+          "planned_kg": "18",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Lower B — Core + Legs",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3500,
+        "protein_g": 180,
+        "carbs_g": 505,
+        "fat_g": 100
+      },
+      "description": [
+        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. · Planned load: 45 kg",
+        "Seated hamstring curl: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 25 kg",
+        "Weighted sit-ups: 2 x 10; hold the listed weight; RPE 5–6. · Planned load: 6 kg",
+        "Pallof press: 2 x 10 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
+        "Front plank: 2 x 20–30 seconds at bodyweight, no added weight.",
+        "Side plank: 1 x 20 seconds per side at bodyweight."
+      ],
+      "exercise_targets": [
+        {
+          "name": "Hack squat",
+          "planned_kg": "45",
+          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6."
+        },
+        {
+          "name": "Seated hamstring curl",
+          "planned_kg": "25",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Weighted sit-ups",
+          "planned_kg": "6",
+          "instructions": "2 x 10; hold the listed weight; RPE 5–6."
+        },
+        {
+          "name": "Pallof press",
+          "planned_kg": "8",
+          "instructions": "2 x 10 per side; RPE 5–6; use a lighter increment if needed."
+        },
+        {
+          "name": "Front plank",
+          "planned_kg": "",
+          "instructions": "2 x 20–30 seconds at bodyweight, no added weight."
+        },
+        {
+          "name": "Side plank",
+          "planned_kg": "",
+          "instructions": "1 x 20 seconds per side at bodyweight."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Mostly Easy Longer Run + Core",
+      "category": "long_run",
+      "run_km": 5,
+      "macros": {
+        "calories": 3600,
+        "protein_g": 170,
+        "carbs_g": 550,
+        "fat_g": 100
+      },
+      "description": [
+        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
+        "Run: Up to 5 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. Slow down, take walk breaks or shorten to 3 km when energy is low. No hard finish.",
+        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
+        "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
+        "Progression: Repeat 5 km until recovery is normal, then add at most 1 km to a later longer run, up to 8 km for this block. Do not chase pace or distance while tired."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Rest or Optional Easy Mobility",
+      "category": "recovery",
+      "run_km": 0,
+      "macros": {
+        "calories": 3150,
+        "protein_g": 165,
+        "carbs_g": 385,
+        "fat_g": 105
+      },
+      "description": [
+        "Warm-up: None required.",
+        "Rest is the priority. Optional 10–15 minutes of gentle cat-cow, open-book rotations, ankle mobility and relaxed stretching. Optional light band pull-aparts and flutter kicks, never to fatigue.",
+        "Recovery: Finish feeling fresher; no make-up training."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Upper A — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Bench press: 3 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Incline dumbbell press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 20 kg",
+        "Lat pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 45 kg",
+        "Dumbbell shoulder press: 1 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Tricep pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 20 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "3 x 5; RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Incline dumbbell press",
+          "planned_kg": "20",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Lat pulldown",
+          "planned_kg": "45",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "1 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Lower A — Legs + Core",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3500,
+        "protein_g": 180,
+        "carbs_g": 505,
+        "fat_g": 100
+      },
+      "description": [
+        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. Omit if legs are not comfortable. · Planned load: 45 kg",
+        "Romanian deadlift: 2 x 8; RPE 5–6; comfortable range of motion. · Planned load: 60 kg",
+        "Seated hamstring curl: 1 x 10; RPE 5–6; use the nearest lighter increment. · Planned load: 25 kg",
+        "Calf raises: 1 x 12; RPE 5–6; omit if calves or Achilles are not comfortable. · Planned load: 35 kg",
+        "Hyperextensions: 1 x 10 at bodyweight only; comfortable controlled range; omit if tiring.",
+        "Pallof press: 1 x 12 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
+        "Front plank: 1 x 20–30 seconds at bodyweight, no added weight."
+      ],
+      "exercise_targets": [
+        {
+          "name": "Hack squat",
+          "planned_kg": "45",
+          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6. Omit if legs are not comfortable."
+        },
+        {
+          "name": "Romanian deadlift",
+          "planned_kg": "60",
+          "instructions": "2 x 8; RPE 5–6; comfortable range of motion."
+        },
+        {
+          "name": "Seated hamstring curl",
+          "planned_kg": "25",
+          "instructions": "1 x 10; RPE 5–6; use the nearest lighter increment."
+        },
+        {
+          "name": "Calf raises",
+          "planned_kg": "35",
+          "instructions": "1 x 12; RPE 5–6; omit if calves or Achilles are not comfortable."
+        },
+        {
+          "name": "Hyperextensions",
+          "planned_kg": "",
+          "instructions": "1 x 10 at bodyweight only; comfortable controlled range; omit if tiring."
+        },
+        {
+          "name": "Pallof press",
+          "planned_kg": "8",
+          "instructions": "1 x 12 per side; RPE 5–6; use a lighter increment if needed."
+        },
+        {
+          "name": "Front plank",
+          "planned_kg": "",
+          "instructions": "1 x 20–30 seconds at bodyweight, no added weight."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Easy Run + Light Core",
+      "category": "easy_run",
+      "run_km": 3,
+      "macros": {
+        "calories": 3400,
+        "protein_g": 165,
+        "carbs_g": 485,
+        "fat_g": 95
+      },
+      "description": [
+        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
+        "Run: Up to 3 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless; go slower, use walk breaks or finish early as needed. No intervals, hills or sprints.",
+        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
+        "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
+        "Progression: Keep this run at 3 km while energy is low. After normal recovery from an easy run, add at most 1 km at a later exposure, up to 5 km; no hard running until usual energy has returned."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Upper B — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Pull-ups: 2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6.",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Bench press: 2 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Dumbbell shoulder press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Face pulls: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 18 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg",
+        "Tricep pulldown: 1 x 12; RPE 5–6; select the nearest lighter stack increment. · Planned load: 20 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Pull-ups",
+          "planned_kg": "",
+          "instructions": "2 x 5 at bodyweight; use assistance or fewer repetitions to stay at RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "2 x 5; RPE 5–6."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Face pulls",
+          "planned_kg": "18",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 12; RPE 5–6; select the nearest lighter stack increment."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Lower B — Core + Legs",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3500,
+        "protein_g": 180,
+        "carbs_g": 505,
+        "fat_g": 100
+      },
+      "description": [
+        "Session: 35–45 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions. Prior-month recovery feedback: stop the session if readiness worsens.",
+        "Hack squat: 2 x 8; listed load is total added plate weight; RPE 5–6. · Planned load: 45 kg",
+        "Seated hamstring curl: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 25 kg",
+        "Weighted sit-ups: 2 x 10; hold the listed weight; RPE 5–6. · Planned load: 6 kg",
+        "Pallof press: 2 x 10 per side; RPE 5–6; use a lighter increment if needed. · Planned load: 8 kg",
+        "Front plank: 2 x 20–30 seconds at bodyweight, no added weight.",
+        "Side plank: 1 x 20 seconds per side at bodyweight."
+      ],
+      "exercise_targets": [
+        {
+          "name": "Hack squat",
+          "planned_kg": "45",
+          "instructions": "2 x 8; listed load is total added plate weight; RPE 5–6."
+        },
+        {
+          "name": "Seated hamstring curl",
+          "planned_kg": "25",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Weighted sit-ups",
+          "planned_kg": "6",
+          "instructions": "2 x 10; hold the listed weight; RPE 5–6."
+        },
+        {
+          "name": "Pallof press",
+          "planned_kg": "8",
+          "instructions": "2 x 10 per side; RPE 5–6; use a lighter increment if needed."
+        },
+        {
+          "name": "Front plank",
+          "planned_kg": "",
+          "instructions": "2 x 20–30 seconds at bodyweight, no added weight."
+        },
+        {
+          "name": "Side plank",
+          "planned_kg": "",
+          "instructions": "1 x 20 seconds per side at bodyweight."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Mostly Easy Longer Run + Core",
+      "category": "long_run",
+      "run_km": 5,
+      "macros": {
+        "calories": 3600,
+        "protein_g": 170,
+        "carbs_g": 550,
+        "fat_g": 100
+      },
+      "description": [
+        "Warm-up: Walk briskly for 5 minutes, then ease into jogging.",
+        "Run: Up to 5 km at conversational RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. Slow down, take walk breaks or shorten to 3 km when energy is low. No hard finish.",
+        "After 10–20 minutes, stop rather than extend if breathing, energy or effort feels unusually difficult.",
+        "Optional core afterward: front plank 2 x 20 seconds and gentle banded flutter kicks 2 x 10 per side. Mat and light elastic band only; omit if legs or energy are not recovered.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Walk for 5 minutes afterward and reassess later that day and the next morning.",
+        "Progression: Repeat 5 km until recovery is normal, then add at most 1 km to a later longer run, up to 8 km for this block. Do not chase pace or distance while tired."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Schedule adjustment",
+      "category": "buffer",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 165,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Schedule adjustment. The exact programme assignment remains pending."
+      ],
+      "exercise_targets": [],
+      "adjustments": []
+    },
+    {
+      "date": "2026-12-19",
+      "title": "Schedule adjustment",
+      "category": "buffer",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 165,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Schedule adjustment. The exact programme assignment remains pending."
+      ],
+      "exercise_targets": [],
+      "adjustments": []
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Rest or Optional Easy Mobility",
+      "category": "recovery",
+      "run_km": 0,
+      "macros": {
+        "calories": 3150,
+        "protein_g": 165,
+        "carbs_g": 385,
+        "fat_g": 105
+      },
+      "description": [
+        "Warm-up: None required.",
+        "Rest is the priority. Optional 10–15 minutes of gentle cat-cow, open-book rotations, ankle mobility and relaxed stretching. Optional light band pull-aparts and flutter kicks, never to fatigue.",
+        "Recovery: Finish feeling fresher; no make-up training."
+      ],
+      "exercise_targets": [],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Upper A — Controlled Session",
+      "category": "gym",
+      "run_km": 0,
+      "macros": {
+        "calories": 3350,
+        "protein_g": 175,
+        "carbs_g": 455,
+        "fat_g": 95
+      },
+      "description": [
+        "Session: 45–60 minutes; leave at least 4 repetitions in reserve. Shorten the session if needed. No failure sets or extra finishers.",
+        "Warm-up: Start with 5–10 minutes of easy movement, then 2–3 gradual ramp sets before the first loaded compound. Reassess how you feel after 10–20 minutes.",
+        "Loads are conservative starting caps, not measured current strength. Use a lower available machine increment or assistance where needed to keep the prescribed effort.",
+        "Continue only while effort feels comfortable. Stop for unusual breathlessness, chest discomfort, dizziness, palpitations or disproportionate fatigue; seek medical advice rather than pushing through.",
+        "Recovery: Keep the next day comfortable; do not progress if the session causes an unusual drop in energy or increased soreness.",
+        "Progression: Start with the listed light loads. Hold or reduce while energy is low. Only after all sets feel controlled at RPE 7 or lower and next-day recovery is normal, add repetitions first, then the smallest available weight increment; do not increase sets and load together. No maximal attempts or catch-up sessions.",
+        "Bench press: 3 x 5; RPE 5–6. · Planned load: 60 kg",
+        "Chest-supported row: 2 x 8; RPE 5–6. · Planned load: 30 kg",
+        "Incline dumbbell press: 2 x 8; listed load is per hand; RPE 5–6. · Planned load: 20 kg",
+        "Lat pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 45 kg",
+        "Dumbbell shoulder press: 1 x 8; listed load is per hand; RPE 5–6. · Planned load: 16 kg",
+        "Tricep pulldown: 1 x 10; RPE 5–6; choose the nearest lighter machine increment. · Planned load: 20 kg",
+        "Hammer curls: 1 x 10 per side; listed load is per hand; RPE 5–6. · Planned load: 12 kg"
+      ],
+      "exercise_targets": [
+        {
+          "name": "Bench press",
+          "planned_kg": "60",
+          "instructions": "3 x 5; RPE 5–6."
+        },
+        {
+          "name": "Chest-supported row",
+          "planned_kg": "30",
+          "instructions": "2 x 8; RPE 5–6."
+        },
+        {
+          "name": "Incline dumbbell press",
+          "planned_kg": "20",
+          "instructions": "2 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Lat pulldown",
+          "planned_kg": "45",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Dumbbell shoulder press",
+          "planned_kg": "16",
+          "instructions": "1 x 8; listed load is per hand; RPE 5–6."
+        },
+        {
+          "name": "Tricep pulldown",
+          "planned_kg": "20",
+          "instructions": "1 x 10; RPE 5–6; choose the nearest lighter machine increment."
+        },
+        {
+          "name": "Hammer curls",
+          "planned_kg": "12",
+          "instructions": "1 x 10 per side; listed load is per hand; RPE 5–6."
+        }
+      ],
+      "adjustments": [
+        "Reduced for prior-month recovery feedback."
+      ]
     }
   ],
-  "workout_count": 8,
-  "screened_window_end": "2026-11-29",
-  "reduced_workout_count_warning": null
+  "workout_count": 19,
+  "screened_window_end": "2026-12-24",
+  "reduced_workout_count_warning": "The 12-week block ended on 2026-12-24; a next-block check-in is required before any later workouts are generated."
 }

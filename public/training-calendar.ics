@@ -2828,10 +2828,10 @@ BEGIN:VEVENT
 UID:hubert-training-20261127@training-calendar
 DTSTAMP:20261115T125950Z
 LAST-MODIFIED:20261115T125950Z
-SEQUENCE:1794747590
+SEQUENCE:1794747591
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:Upper A — Light Session
+SUMMARY:Skipped — Upper A — Light Session
 DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
  5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
  lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
@@ -2868,12 +2868,55 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hubert-training-20261128@training-calendar
-DTSTAMP:20261115T125950Z
-LAST-MODIFIED:20261115T125950Z
-SEQUENCE:1794747590
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-SUMMARY:Lower A — Light Session
+SUMMARY:Upper A — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Bench press: 3 x 5\; RPE 5–6. · Planned load: 60 kg\n2. 
+ Chest-supported row: 2 x 8\; RPE 5–6. · Planned load: 30 kg\n3. Inclin
+ e dumbbell press: 2 x 8\; listed load is per hand\; RPE 5–6. · Planned
+  load: 20 kg\n4. Lat pulldown: 1 x 10\; RPE 5–6\; choose the nearest li
+ ghter machine increment. · Planned load: 45 kg\n5. Dumbbell shoulder pre
+ ss: 1 x 8\; listed load is per hand\; RPE 5–6. · Planned load: 16 kg\n
+ \n\nAccessories — rest 90–150 sec between sets:\n6. Tricep pulldown: 
+ 1 x 10\; RPE 5–6\; choose the nearest lighter machine increment. · Pla
+ nned load: 20 kg\n7. Hammer curls: 1 x 10 per side\; listed load is per h
+ and\; RPE 5–6. · Planned load: 12 kg\n\n\nSession Notes:\n- Session: 4
+ 5–60 minutes\; leave at least 4 repetitions in reserve. Shorten the ses
+ sion if needed. No failure sets or extra finishers.\n- Loads are conserva
+ tive starting caps\, not measured current strength. Use a lower available
+  machine increment or assistance where needed to keep the prescribed effo
+ rt.\n- Continue only while effort feels comfortable. Stop for unusual bre
+ athlessness\, chest discomfort\, dizziness\, palpitations or disproportio
+ nate fatigue\; seek medical advice rather than pushing through.\n\n\nFuel
+ ing:\n- Hit daily macros\, keep protein near target\, and place carbohydr
+ ates before and after training.\n\n\nRecovery:\n- Keep the next day comfo
+ rtable\; do not progress if the session causes an unusual drop in energy 
+ or increased soreness.\n\n\nProgression & Guardrails:\n- Progression: Sta
+ rt with the listed light loads. Hold or reduce while energy is low. Only 
+ after all sets feel controlled at RPE 7 or lower and next-day recovery is
+  normal\, add repetitions first\, then the smallest available weight incr
+ ement\; do not increase sets and load together. No maximal attempts or ca
+ tch-up sessions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261129@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Lower A — Legs + Core
 DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
  00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
  n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
@@ -2903,20 +2946,21 @@ DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
  ep protein near target\, and place carbohydrates before and after trainin
  g.\n\n\nRecovery:\n- Keep the next day comfortable\; do not progress if t
  he session causes an unusual drop in energy or increased soreness.\n\n\nP
- rogression & Guardrails:\n- Progression: Keep the listed loads as startin
- g caps for this block. Reduce load or sets to stay at RPE 5–6\; increas
- e only after every set is comfortable and recovery is normal the next day
- \, using the smallest available increment. Never make up missed work. Pri
- or-month recovery feedback: stop the session if readiness worsens.
+ rogression & Guardrails:\n- Progression: Start with the listed light load
+ s. Hold or reduce while energy is low. Only after all sets feel controlle
+ d at RPE 7 or lower and next-day recovery is normal\, add repetitions fir
+ st\, then the smallest available weight increment\; do not increase sets 
+ and load together. No maximal attempts or catch-up sessions. Prior-month 
+ recovery feedback: stop the session if readiness worsens.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:hubert-training-20261129@training-calendar
-DTSTAMP:20261115T125950Z
-LAST-MODIFIED:20261115T125950Z
-SEQUENCE:1794747590
-DTSTART;VALUE=DATE:20261129
-DTEND;VALUE=DATE:20261130
+UID:hubert-training-20261130@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
 SUMMARY:Easy Run + Light Core
 DESCRIPTION:Overview:\nMacros: 3400 kcal\, 165 g protein\, 485 g carbs\, 9
  5 g fat\nMacro timing: 30-60 g carbs 60-120 min before running\, then 25-
@@ -2936,8 +2980,742 @@ DESCRIPTION:Overview:\nMacros: 3400 kcal\, 165 g protein\, 485 g carbs\, 9
  nFueling:\n- Hit daily macros\, keep protein near target\, and place carb
  ohydrates before and after training.\n\n\nRecovery:\n- Walk for 5 minutes
   afterward and reassess later that day and the next morning.\n\n\nProgres
- sion & Guardrails:\n- Progression: Do not chase distance or pace this for
- tnight. Extend only when easy running and next-day recovery feel normal.
+ sion & Guardrails:\n- Progression: Keep this run at 3 km while energy is 
+ low. After normal recovery from an easy run\, add at most 1 km at a later
+  exposure\, up to 5 km\; no hard running until usual energy has returned.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261201@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:Upper B — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Pull-ups: 2 x 5 at bodyweight\; use assistance or fewer rep
+ etitions to stay at RPE 5–6.\n2. Chest-supported row: 2 x 8\; RPE 5–6
+ . · Planned load: 30 kg\n3. Bench press: 2 x 5\; RPE 5–6. · Planned l
+ oad: 60 kg\n4. Dumbbell shoulder press: 2 x 8\; listed load is per hand\;
+  RPE 5–6. · Planned load: 16 kg\n\n\nAccessories — rest 90–150 sec
+  between sets:\n5. Face pulls: 1 x 12\; RPE 5–6\; select the nearest li
+ ghter stack increment. · Planned load: 18 kg\n6. Hammer curls: 1 x 10 pe
+ r side\; listed load is per hand\; RPE 5–6. · Planned load: 12 kg\n7. 
+ Tricep pulldown: 1 x 12\; RPE 5–6\; select the nearest lighter stack in
+ crement. · Planned load: 20 kg\n\n\nSession Notes:\n- Session: 45–60 m
+ inutes\; leave at least 4 repetitions in reserve. Shorten the session if 
+ needed. No failure sets or extra finishers.\n- Loads are conservative sta
+ rting caps\, not measured current strength. Use a lower available machine
+  increment or assistance where needed to keep the prescribed effort.\n- C
+ ontinue only while effort feels comfortable. Stop for unusual breathlessn
+ ess\, chest discomfort\, dizziness\, palpitations or disproportionate fat
+ igue\; seek medical advice rather than pushing through.\n\n\nFueling:\n- 
+ Hit daily macros\, keep protein near target\, and place carbohydrates bef
+ ore and after training.\n\n\nRecovery:\n- Keep the next day comfortable\;
+  do not progress if the session causes an unusual drop in energy or incre
+ ased soreness.\n\n\nProgression & Guardrails:\n- Progression: Start with 
+ the listed light loads. Hold or reduce while energy is low. Only after al
+ l sets feel controlled at RPE 7 or lower and next-day recovery is normal\
+ , add repetitions first\, then the smallest available weight increment\; 
+ do not increase sets and load together. No maximal attempts or catch-up s
+ essions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261202@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Lower B — Core + Legs
+DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
+ 00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
+ n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
+ ter.\nCategory: gym\nRun volume: 0 km\n\n\nAdjustments:\n- Reduced for pr
+ ior-month recovery feedback.\n\n\nWarm-Up:\n- Start with 5–10 minutes o
+ f easy movement\, then 2–3 gradual ramp sets before the first loaded co
+ mpound. Reassess how you feel after 10–20 minutes.\n\n\nCompound Lifts 
+ — rest 3–4 min between sets:\n1. Hack squat: 2 x 8\; listed load is t
+ otal added plate weight\; RPE 5–6. · Planned load: 45 kg\n\n\nAccessor
+ ies — rest 90–150 sec between sets:\n2. Seated hamstring curl: 1 x 10
+ \; RPE 5–6\; choose the nearest lighter machine increment. · Planned l
+ oad: 25 kg\n\n\nCore:\n3. Weighted sit-ups: 2 x 10\; hold the listed weig
+ ht\; RPE 5–6. · Planned load: 6 kg\n4. Pallof press: 2 x 10 per side\;
+  RPE 5–6\; use a lighter increment if needed. · Planned load: 8 kg\n5.
+  Front plank: 2 x 20–30 seconds at bodyweight\, no added weight.\n6. Si
+ de plank: 1 x 20 seconds per side at bodyweight.\n\n\nSession Notes:\n- S
+ ession: 35–45 minutes\; leave at least 4 repetitions in reserve. Shorte
+ n the session if needed. No failure sets or extra finishers.\n- Loads are
+  conservative starting caps\, not measured current strength. Use a lower 
+ available machine increment or assistance where needed to keep the prescr
+ ibed effort.\n- Continue only while effort feels comfortable. Stop for un
+ usual breathlessness\, chest discomfort\, dizziness\, palpitations or dis
+ proportionate fatigue\; seek medical advice rather than pushing through.\
+ n\n\nFueling:\n- Hit daily macros\, keep protein near target\, and place 
+ carbohydrates before and after training.\n\n\nRecovery:\n- Keep the next 
+ day comfortable\; do not progress if the session causes an unusual drop i
+ n energy or increased soreness.\n\n\nProgression & Guardrails:\n- Progres
+ sion: Start with the listed light loads. Hold or reduce while energy is l
+ ow. Only after all sets feel controlled at RPE 7 or lower and next-day re
+ covery is normal\, add repetitions first\, then the smallest available we
+ ight increment\; do not increase sets and load together. No maximal attem
+ pts or catch-up sessions. Prior-month recovery feedback: stop the session
+  if readiness worsens.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261203@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Mostly Easy Longer Run + Core
+DESCRIPTION:Overview:\nMacros: 3600 kcal\, 170 g protein\, 550 g carbs\, 1
+ 00 g fat\nMacro timing: 80-110 g carbs in the 2-3 hours before running\, 
+ 25-35 g protein after\, and another carb-heavy meal within 2 hours.\nCate
+ gory: long_run\nRun volume: 5 km\n\n\nAdjustments:\n- Reduced for prior-m
+ onth recovery feedback.\n\n\nWarm-Up:\n- Walk briskly for 5 minutes\, the
+ n ease into jogging.\n\n\nMain Work:\n- Run: Up to 5 km at conversational
+  RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. S
+ low down\, take walk breaks or shorten to 3 km when energy is low. No har
+ d finish.\n- After 10–20 minutes\, stop rather than extend if breathing
+ \, energy or effort feels unusually difficult.\n- Continue only while eff
+ ort feels comfortable. Stop for unusual breathlessness\, chest discomfort
+ \, dizziness\, palpitations or disproportionate fatigue\; seek medical ad
+ vice rather than pushing through.\n\n\nOptional:\n- front plank 2 x 20 se
+ conds and gentle banded flutter kicks 2 x 10 per side. Mat and light elas
+ tic band only\; omit if legs or energy are not recovered.\n\n\nRun:\n- Pl
+ anned running volume: 5 km.\n\n\nFueling:\n- Hit daily macros\, keep prot
+ ein near target\, and place carbohydrates before and after training.\n\n\
+ nRecovery:\n- Walk for 5 minutes afterward and reassess later that day an
+ d the next morning.\n\n\nProgression & Guardrails:\n- Progression: Repeat
+  5 km until recovery is normal\, then add at most 1 km to a later longer 
+ run\, up to 8 km for this block. Do not chase pace or distance while tire
+ d.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261204@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Rest or Optional Easy Mobility
+DESCRIPTION:Overview:\nMacros: 3150 kcal\, 165 g protein\, 385 g carbs\, 1
+ 05 g fat\nMacro timing: keep protein evenly split across meals and place 
+ most carbs around activity.\nCategory: recovery\nRun volume: 0 km\n\n\nAd
+ justments:\n- Reduced for prior-month recovery feedback.\n\n\nWarm-Up:\n-
+  None required.\n\n\nMain Work:\n- Rest is the priority. Optional 10–15
+  minutes of gentle cat-cow\, open-book rotations\, ankle mobility and rel
+ axed stretching. Optional light band pull-aparts and flutter kicks\, neve
+ r to fatigue.\n\n\nFueling:\n- Hit daily macros\, keep protein near targe
+ t\, and place carbohydrates before and after training.\n\n\nRecovery:\n- 
+ Finish feeling fresher\; no make-up training.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261205@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Upper A — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Bench press: 3 x 5\; RPE 5–6. · Planned load: 60 kg\n2. 
+ Chest-supported row: 2 x 8\; RPE 5–6. · Planned load: 30 kg\n3. Inclin
+ e dumbbell press: 2 x 8\; listed load is per hand\; RPE 5–6. · Planned
+  load: 20 kg\n4. Lat pulldown: 1 x 10\; RPE 5–6\; choose the nearest li
+ ghter machine increment. · Planned load: 45 kg\n5. Dumbbell shoulder pre
+ ss: 1 x 8\; listed load is per hand\; RPE 5–6. · Planned load: 16 kg\n
+ \n\nAccessories — rest 90–150 sec between sets:\n6. Tricep pulldown: 
+ 1 x 10\; RPE 5–6\; choose the nearest lighter machine increment. · Pla
+ nned load: 20 kg\n7. Hammer curls: 1 x 10 per side\; listed load is per h
+ and\; RPE 5–6. · Planned load: 12 kg\n\n\nSession Notes:\n- Session: 4
+ 5–60 minutes\; leave at least 4 repetitions in reserve. Shorten the ses
+ sion if needed. No failure sets or extra finishers.\n- Loads are conserva
+ tive starting caps\, not measured current strength. Use a lower available
+  machine increment or assistance where needed to keep the prescribed effo
+ rt.\n- Continue only while effort feels comfortable. Stop for unusual bre
+ athlessness\, chest discomfort\, dizziness\, palpitations or disproportio
+ nate fatigue\; seek medical advice rather than pushing through.\n\n\nFuel
+ ing:\n- Hit daily macros\, keep protein near target\, and place carbohydr
+ ates before and after training.\n\n\nRecovery:\n- Keep the next day comfo
+ rtable\; do not progress if the session causes an unusual drop in energy 
+ or increased soreness.\n\n\nProgression & Guardrails:\n- Progression: Sta
+ rt with the listed light loads. Hold or reduce while energy is low. Only 
+ after all sets feel controlled at RPE 7 or lower and next-day recovery is
+  normal\, add repetitions first\, then the smallest available weight incr
+ ement\; do not increase sets and load together. No maximal attempts or ca
+ tch-up sessions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261206@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Lower A — Legs + Core
+DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
+ 00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
+ n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
+ ter.\nCategory: gym\nRun volume: 0 km\n\n\nAdjustments:\n- Reduced for pr
+ ior-month recovery feedback.\n\n\nWarm-Up:\n- Start with 5–10 minutes o
+ f easy movement\, then 2–3 gradual ramp sets before the first loaded co
+ mpound. Reassess how you feel after 10–20 minutes.\n\n\nCompound Lifts 
+ — rest 3–4 min between sets:\n1. Hack squat: 2 x 8\; listed load is t
+ otal added plate weight\; RPE 5–6. Omit if legs are not comfortable. ·
+  Planned load: 45 kg\n2. Romanian deadlift: 2 x 8\; RPE 5–6\; comfortab
+ le range of motion. · Planned load: 60 kg\n\n\nAccessories — rest 90
+ –150 sec between sets:\n3. Seated hamstring curl: 1 x 10\; RPE 5–6\; 
+ use the nearest lighter increment. · Planned load: 25 kg\n4. Calf raises
+ : 1 x 12\; RPE 5–6\; omit if calves or Achilles are not comfortable. ·
+  Planned load: 35 kg\n5. Hyperextensions: 1 x 10 at bodyweight only\; com
+ fortable controlled range\; omit if tiring.\n\n\nCore:\n6. Pallof press: 
+ 1 x 12 per side\; RPE 5–6\; use a lighter increment if needed. · Plann
+ ed load: 8 kg\n7. Front plank: 1 x 20–30 seconds at bodyweight\, no add
+ ed weight.\n\n\nSession Notes:\n- Session: 35–45 minutes\; leave at lea
+ st 4 repetitions in reserve. Shorten the session if needed. No failure se
+ ts or extra finishers.\n- Loads are conservative starting caps\, not meas
+ ured current strength. Use a lower available machine increment or assista
+ nce where needed to keep the prescribed effort.\n- Continue only while ef
+ fort feels comfortable. Stop for unusual breathlessness\, chest discomfor
+ t\, dizziness\, palpitations or disproportionate fatigue\; seek medical a
+ dvice rather than pushing through.\n\n\nFueling:\n- Hit daily macros\, ke
+ ep protein near target\, and place carbohydrates before and after trainin
+ g.\n\n\nRecovery:\n- Keep the next day comfortable\; do not progress if t
+ he session causes an unusual drop in energy or increased soreness.\n\n\nP
+ rogression & Guardrails:\n- Progression: Start with the listed light load
+ s. Hold or reduce while energy is low. Only after all sets feel controlle
+ d at RPE 7 or lower and next-day recovery is normal\, add repetitions fir
+ st\, then the smallest available weight increment\; do not increase sets 
+ and load together. No maximal attempts or catch-up sessions. Prior-month 
+ recovery feedback: stop the session if readiness worsens.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261207@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:Easy Run + Light Core
+DESCRIPTION:Overview:\nMacros: 3400 kcal\, 165 g protein\, 485 g carbs\, 9
+ 5 g fat\nMacro timing: 30-60 g carbs 60-120 min before running\, then 25-
+ 35 g protein plus carbs after.\nCategory: easy_run\nRun volume: 3 km\n\n\
+ nAdjustments:\n- Reduced for prior-month recovery feedback.\n\n\nWarm-Up:
+ \n- Walk briskly for 5 minutes\, then ease into jogging.\n\n\nMain Work:\
+ n- Run: Up to 3 km at conversational RPE 2–3. Pace guide approximately 
+ 5:45–6:30/km only if effortless\; go slower\, use walk breaks or finish
+  early as needed. No intervals\, hills or sprints.\n- After 10–20 minut
+ es\, stop rather than extend if breathing\, energy or effort feels unusua
+ lly difficult.\n- Continue only while effort feels comfortable. Stop for 
+ unusual breathlessness\, chest discomfort\, dizziness\, palpitations or d
+ isproportionate fatigue\; seek medical advice rather than pushing through
+ .\n\n\nOptional:\n- front plank 2 x 20 seconds and gentle banded flutter 
+ kicks 2 x 10 per side. Mat and light elastic band only\; omit if legs or 
+ energy are not recovered.\n\n\nRun:\n- Planned running volume: 3 km.\n\n\
+ nFueling:\n- Hit daily macros\, keep protein near target\, and place carb
+ ohydrates before and after training.\n\n\nRecovery:\n- Walk for 5 minutes
+  afterward and reassess later that day and the next morning.\n\n\nProgres
+ sion & Guardrails:\n- Progression: Keep this run at 3 km while energy is 
+ low. After normal recovery from an easy run\, add at most 1 km at a later
+  exposure\, up to 5 km\; no hard running until usual energy has returned.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261208@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Upper B — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Pull-ups: 2 x 5 at bodyweight\; use assistance or fewer rep
+ etitions to stay at RPE 5–6.\n2. Chest-supported row: 2 x 8\; RPE 5–6
+ . · Planned load: 30 kg\n3. Bench press: 2 x 5\; RPE 5–6. · Planned l
+ oad: 60 kg\n4. Dumbbell shoulder press: 2 x 8\; listed load is per hand\;
+  RPE 5–6. · Planned load: 16 kg\n\n\nAccessories — rest 90–150 sec
+  between sets:\n5. Face pulls: 1 x 12\; RPE 5–6\; select the nearest li
+ ghter stack increment. · Planned load: 18 kg\n6. Hammer curls: 1 x 10 pe
+ r side\; listed load is per hand\; RPE 5–6. · Planned load: 12 kg\n7. 
+ Tricep pulldown: 1 x 12\; RPE 5–6\; select the nearest lighter stack in
+ crement. · Planned load: 20 kg\n\n\nSession Notes:\n- Session: 45–60 m
+ inutes\; leave at least 4 repetitions in reserve. Shorten the session if 
+ needed. No failure sets or extra finishers.\n- Loads are conservative sta
+ rting caps\, not measured current strength. Use a lower available machine
+  increment or assistance where needed to keep the prescribed effort.\n- C
+ ontinue only while effort feels comfortable. Stop for unusual breathlessn
+ ess\, chest discomfort\, dizziness\, palpitations or disproportionate fat
+ igue\; seek medical advice rather than pushing through.\n\n\nFueling:\n- 
+ Hit daily macros\, keep protein near target\, and place carbohydrates bef
+ ore and after training.\n\n\nRecovery:\n- Keep the next day comfortable\;
+  do not progress if the session causes an unusual drop in energy or incre
+ ased soreness.\n\n\nProgression & Guardrails:\n- Progression: Start with 
+ the listed light loads. Hold or reduce while energy is low. Only after al
+ l sets feel controlled at RPE 7 or lower and next-day recovery is normal\
+ , add repetitions first\, then the smallest available weight increment\; 
+ do not increase sets and load together. No maximal attempts or catch-up s
+ essions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261209@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Lower B — Core + Legs
+DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
+ 00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
+ n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
+ ter.\nCategory: gym\nRun volume: 0 km\n\n\nAdjustments:\n- Reduced for pr
+ ior-month recovery feedback.\n\n\nWarm-Up:\n- Start with 5–10 minutes o
+ f easy movement\, then 2–3 gradual ramp sets before the first loaded co
+ mpound. Reassess how you feel after 10–20 minutes.\n\n\nCompound Lifts 
+ — rest 3–4 min between sets:\n1. Hack squat: 2 x 8\; listed load is t
+ otal added plate weight\; RPE 5–6. · Planned load: 45 kg\n\n\nAccessor
+ ies — rest 90–150 sec between sets:\n2. Seated hamstring curl: 1 x 10
+ \; RPE 5–6\; choose the nearest lighter machine increment. · Planned l
+ oad: 25 kg\n\n\nCore:\n3. Weighted sit-ups: 2 x 10\; hold the listed weig
+ ht\; RPE 5–6. · Planned load: 6 kg\n4. Pallof press: 2 x 10 per side\;
+  RPE 5–6\; use a lighter increment if needed. · Planned load: 8 kg\n5.
+  Front plank: 2 x 20–30 seconds at bodyweight\, no added weight.\n6. Si
+ de plank: 1 x 20 seconds per side at bodyweight.\n\n\nSession Notes:\n- S
+ ession: 35–45 minutes\; leave at least 4 repetitions in reserve. Shorte
+ n the session if needed. No failure sets or extra finishers.\n- Loads are
+  conservative starting caps\, not measured current strength. Use a lower 
+ available machine increment or assistance where needed to keep the prescr
+ ibed effort.\n- Continue only while effort feels comfortable. Stop for un
+ usual breathlessness\, chest discomfort\, dizziness\, palpitations or dis
+ proportionate fatigue\; seek medical advice rather than pushing through.\
+ n\n\nFueling:\n- Hit daily macros\, keep protein near target\, and place 
+ carbohydrates before and after training.\n\n\nRecovery:\n- Keep the next 
+ day comfortable\; do not progress if the session causes an unusual drop i
+ n energy or increased soreness.\n\n\nProgression & Guardrails:\n- Progres
+ sion: Start with the listed light loads. Hold or reduce while energy is l
+ ow. Only after all sets feel controlled at RPE 7 or lower and next-day re
+ covery is normal\, add repetitions first\, then the smallest available we
+ ight increment\; do not increase sets and load together. No maximal attem
+ pts or catch-up sessions. Prior-month recovery feedback: stop the session
+  if readiness worsens.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261210@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Mostly Easy Longer Run + Core
+DESCRIPTION:Overview:\nMacros: 3600 kcal\, 170 g protein\, 550 g carbs\, 1
+ 00 g fat\nMacro timing: 80-110 g carbs in the 2-3 hours before running\, 
+ 25-35 g protein after\, and another carb-heavy meal within 2 hours.\nCate
+ gory: long_run\nRun volume: 5 km\n\n\nAdjustments:\n- Reduced for prior-m
+ onth recovery feedback.\n\n\nWarm-Up:\n- Walk briskly for 5 minutes\, the
+ n ease into jogging.\n\n\nMain Work:\n- Run: Up to 5 km at conversational
+  RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. S
+ low down\, take walk breaks or shorten to 3 km when energy is low. No har
+ d finish.\n- After 10–20 minutes\, stop rather than extend if breathing
+ \, energy or effort feels unusually difficult.\n- Continue only while eff
+ ort feels comfortable. Stop for unusual breathlessness\, chest discomfort
+ \, dizziness\, palpitations or disproportionate fatigue\; seek medical ad
+ vice rather than pushing through.\n\n\nOptional:\n- front plank 2 x 20 se
+ conds and gentle banded flutter kicks 2 x 10 per side. Mat and light elas
+ tic band only\; omit if legs or energy are not recovered.\n\n\nRun:\n- Pl
+ anned running volume: 5 km.\n\n\nFueling:\n- Hit daily macros\, keep prot
+ ein near target\, and place carbohydrates before and after training.\n\n\
+ nRecovery:\n- Walk for 5 minutes afterward and reassess later that day an
+ d the next morning.\n\n\nProgression & Guardrails:\n- Progression: Repeat
+  5 km until recovery is normal\, then add at most 1 km to a later longer 
+ run\, up to 8 km for this block. Do not chase pace or distance while tire
+ d.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261211@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Rest or Optional Easy Mobility
+DESCRIPTION:Overview:\nMacros: 3150 kcal\, 165 g protein\, 385 g carbs\, 1
+ 05 g fat\nMacro timing: keep protein evenly split across meals and place 
+ most carbs around activity.\nCategory: recovery\nRun volume: 0 km\n\n\nAd
+ justments:\n- Reduced for prior-month recovery feedback.\n\n\nWarm-Up:\n-
+  None required.\n\n\nMain Work:\n- Rest is the priority. Optional 10–15
+  minutes of gentle cat-cow\, open-book rotations\, ankle mobility and rel
+ axed stretching. Optional light band pull-aparts and flutter kicks\, neve
+ r to fatigue.\n\n\nFueling:\n- Hit daily macros\, keep protein near targe
+ t\, and place carbohydrates before and after training.\n\n\nRecovery:\n- 
+ Finish feeling fresher\; no make-up training.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261212@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Upper A — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Bench press: 3 x 5\; RPE 5–6. · Planned load: 60 kg\n2. 
+ Chest-supported row: 2 x 8\; RPE 5–6. · Planned load: 30 kg\n3. Inclin
+ e dumbbell press: 2 x 8\; listed load is per hand\; RPE 5–6. · Planned
+  load: 20 kg\n4. Lat pulldown: 1 x 10\; RPE 5–6\; choose the nearest li
+ ghter machine increment. · Planned load: 45 kg\n5. Dumbbell shoulder pre
+ ss: 1 x 8\; listed load is per hand\; RPE 5–6. · Planned load: 16 kg\n
+ \n\nAccessories — rest 90–150 sec between sets:\n6. Tricep pulldown: 
+ 1 x 10\; RPE 5–6\; choose the nearest lighter machine increment. · Pla
+ nned load: 20 kg\n7. Hammer curls: 1 x 10 per side\; listed load is per h
+ and\; RPE 5–6. · Planned load: 12 kg\n\n\nSession Notes:\n- Session: 4
+ 5–60 minutes\; leave at least 4 repetitions in reserve. Shorten the ses
+ sion if needed. No failure sets or extra finishers.\n- Loads are conserva
+ tive starting caps\, not measured current strength. Use a lower available
+  machine increment or assistance where needed to keep the prescribed effo
+ rt.\n- Continue only while effort feels comfortable. Stop for unusual bre
+ athlessness\, chest discomfort\, dizziness\, palpitations or disproportio
+ nate fatigue\; seek medical advice rather than pushing through.\n\n\nFuel
+ ing:\n- Hit daily macros\, keep protein near target\, and place carbohydr
+ ates before and after training.\n\n\nRecovery:\n- Keep the next day comfo
+ rtable\; do not progress if the session causes an unusual drop in energy 
+ or increased soreness.\n\n\nProgression & Guardrails:\n- Progression: Sta
+ rt with the listed light loads. Hold or reduce while energy is low. Only 
+ after all sets feel controlled at RPE 7 or lower and next-day recovery is
+  normal\, add repetitions first\, then the smallest available weight incr
+ ement\; do not increase sets and load together. No maximal attempts or ca
+ tch-up sessions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261213@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Lower A — Legs + Core
+DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
+ 00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
+ n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
+ ter.\nCategory: gym\nRun volume: 0 km\n\n\nAdjustments:\n- Reduced for pr
+ ior-month recovery feedback.\n\n\nWarm-Up:\n- Start with 5–10 minutes o
+ f easy movement\, then 2–3 gradual ramp sets before the first loaded co
+ mpound. Reassess how you feel after 10–20 minutes.\n\n\nCompound Lifts 
+ — rest 3–4 min between sets:\n1. Hack squat: 2 x 8\; listed load is t
+ otal added plate weight\; RPE 5–6. Omit if legs are not comfortable. ·
+  Planned load: 45 kg\n2. Romanian deadlift: 2 x 8\; RPE 5–6\; comfortab
+ le range of motion. · Planned load: 60 kg\n\n\nAccessories — rest 90
+ –150 sec between sets:\n3. Seated hamstring curl: 1 x 10\; RPE 5–6\; 
+ use the nearest lighter increment. · Planned load: 25 kg\n4. Calf raises
+ : 1 x 12\; RPE 5–6\; omit if calves or Achilles are not comfortable. ·
+  Planned load: 35 kg\n5. Hyperextensions: 1 x 10 at bodyweight only\; com
+ fortable controlled range\; omit if tiring.\n\n\nCore:\n6. Pallof press: 
+ 1 x 12 per side\; RPE 5–6\; use a lighter increment if needed. · Plann
+ ed load: 8 kg\n7. Front plank: 1 x 20–30 seconds at bodyweight\, no add
+ ed weight.\n\n\nSession Notes:\n- Session: 35–45 minutes\; leave at lea
+ st 4 repetitions in reserve. Shorten the session if needed. No failure se
+ ts or extra finishers.\n- Loads are conservative starting caps\, not meas
+ ured current strength. Use a lower available machine increment or assista
+ nce where needed to keep the prescribed effort.\n- Continue only while ef
+ fort feels comfortable. Stop for unusual breathlessness\, chest discomfor
+ t\, dizziness\, palpitations or disproportionate fatigue\; seek medical a
+ dvice rather than pushing through.\n\n\nFueling:\n- Hit daily macros\, ke
+ ep protein near target\, and place carbohydrates before and after trainin
+ g.\n\n\nRecovery:\n- Keep the next day comfortable\; do not progress if t
+ he session causes an unusual drop in energy or increased soreness.\n\n\nP
+ rogression & Guardrails:\n- Progression: Start with the listed light load
+ s. Hold or reduce while energy is low. Only after all sets feel controlle
+ d at RPE 7 or lower and next-day recovery is normal\, add repetitions fir
+ st\, then the smallest available weight increment\; do not increase sets 
+ and load together. No maximal attempts or catch-up sessions. Prior-month 
+ recovery feedback: stop the session if readiness worsens.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261214@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Easy Run + Light Core
+DESCRIPTION:Overview:\nMacros: 3400 kcal\, 165 g protein\, 485 g carbs\, 9
+ 5 g fat\nMacro timing: 30-60 g carbs 60-120 min before running\, then 25-
+ 35 g protein plus carbs after.\nCategory: easy_run\nRun volume: 3 km\n\n\
+ nAdjustments:\n- Reduced for prior-month recovery feedback.\n\n\nWarm-Up:
+ \n- Walk briskly for 5 minutes\, then ease into jogging.\n\n\nMain Work:\
+ n- Run: Up to 3 km at conversational RPE 2–3. Pace guide approximately 
+ 5:45–6:30/km only if effortless\; go slower\, use walk breaks or finish
+  early as needed. No intervals\, hills or sprints.\n- After 10–20 minut
+ es\, stop rather than extend if breathing\, energy or effort feels unusua
+ lly difficult.\n- Continue only while effort feels comfortable. Stop for 
+ unusual breathlessness\, chest discomfort\, dizziness\, palpitations or d
+ isproportionate fatigue\; seek medical advice rather than pushing through
+ .\n\n\nOptional:\n- front plank 2 x 20 seconds and gentle banded flutter 
+ kicks 2 x 10 per side. Mat and light elastic band only\; omit if legs or 
+ energy are not recovered.\n\n\nRun:\n- Planned running volume: 3 km.\n\n\
+ nFueling:\n- Hit daily macros\, keep protein near target\, and place carb
+ ohydrates before and after training.\n\n\nRecovery:\n- Walk for 5 minutes
+  afterward and reassess later that day and the next morning.\n\n\nProgres
+ sion & Guardrails:\n- Progression: Keep this run at 3 km while energy is 
+ low. After normal recovery from an easy run\, add at most 1 km at a later
+  exposure\, up to 5 km\; no hard running until usual energy has returned.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261215@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Upper B — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Pull-ups: 2 x 5 at bodyweight\; use assistance or fewer rep
+ etitions to stay at RPE 5–6.\n2. Chest-supported row: 2 x 8\; RPE 5–6
+ . · Planned load: 30 kg\n3. Bench press: 2 x 5\; RPE 5–6. · Planned l
+ oad: 60 kg\n4. Dumbbell shoulder press: 2 x 8\; listed load is per hand\;
+  RPE 5–6. · Planned load: 16 kg\n\n\nAccessories — rest 90–150 sec
+  between sets:\n5. Face pulls: 1 x 12\; RPE 5–6\; select the nearest li
+ ghter stack increment. · Planned load: 18 kg\n6. Hammer curls: 1 x 10 pe
+ r side\; listed load is per hand\; RPE 5–6. · Planned load: 12 kg\n7. 
+ Tricep pulldown: 1 x 12\; RPE 5–6\; select the nearest lighter stack in
+ crement. · Planned load: 20 kg\n\n\nSession Notes:\n- Session: 45–60 m
+ inutes\; leave at least 4 repetitions in reserve. Shorten the session if 
+ needed. No failure sets or extra finishers.\n- Loads are conservative sta
+ rting caps\, not measured current strength. Use a lower available machine
+  increment or assistance where needed to keep the prescribed effort.\n- C
+ ontinue only while effort feels comfortable. Stop for unusual breathlessn
+ ess\, chest discomfort\, dizziness\, palpitations or disproportionate fat
+ igue\; seek medical advice rather than pushing through.\n\n\nFueling:\n- 
+ Hit daily macros\, keep protein near target\, and place carbohydrates bef
+ ore and after training.\n\n\nRecovery:\n- Keep the next day comfortable\;
+  do not progress if the session causes an unusual drop in energy or incre
+ ased soreness.\n\n\nProgression & Guardrails:\n- Progression: Start with 
+ the listed light loads. Hold or reduce while energy is low. Only after al
+ l sets feel controlled at RPE 7 or lower and next-day recovery is normal\
+ , add repetitions first\, then the smallest available weight increment\; 
+ do not increase sets and load together. No maximal attempts or catch-up s
+ essions.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261216@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Lower B — Core + Legs
+DESCRIPTION:Overview:\nMacros: 3500 kcal\, 180 g protein\, 505 g carbs\, 1
+ 00 g fat\nMacro timing: hit the higher protein target with 40-45 g protei
+ n in 4 meals\, plus 50-80 g carbs before heavy lifting and carbs again af
+ ter.\nCategory: gym\nRun volume: 0 km\n\n\nAdjustments:\n- Reduced for pr
+ ior-month recovery feedback.\n\n\nWarm-Up:\n- Start with 5–10 minutes o
+ f easy movement\, then 2–3 gradual ramp sets before the first loaded co
+ mpound. Reassess how you feel after 10–20 minutes.\n\n\nCompound Lifts 
+ — rest 3–4 min between sets:\n1. Hack squat: 2 x 8\; listed load is t
+ otal added plate weight\; RPE 5–6. · Planned load: 45 kg\n\n\nAccessor
+ ies — rest 90–150 sec between sets:\n2. Seated hamstring curl: 1 x 10
+ \; RPE 5–6\; choose the nearest lighter machine increment. · Planned l
+ oad: 25 kg\n\n\nCore:\n3. Weighted sit-ups: 2 x 10\; hold the listed weig
+ ht\; RPE 5–6. · Planned load: 6 kg\n4. Pallof press: 2 x 10 per side\;
+  RPE 5–6\; use a lighter increment if needed. · Planned load: 8 kg\n5.
+  Front plank: 2 x 20–30 seconds at bodyweight\, no added weight.\n6. Si
+ de plank: 1 x 20 seconds per side at bodyweight.\n\n\nSession Notes:\n- S
+ ession: 35–45 minutes\; leave at least 4 repetitions in reserve. Shorte
+ n the session if needed. No failure sets or extra finishers.\n- Loads are
+  conservative starting caps\, not measured current strength. Use a lower 
+ available machine increment or assistance where needed to keep the prescr
+ ibed effort.\n- Continue only while effort feels comfortable. Stop for un
+ usual breathlessness\, chest discomfort\, dizziness\, palpitations or dis
+ proportionate fatigue\; seek medical advice rather than pushing through.\
+ n\n\nFueling:\n- Hit daily macros\, keep protein near target\, and place 
+ carbohydrates before and after training.\n\n\nRecovery:\n- Keep the next 
+ day comfortable\; do not progress if the session causes an unusual drop i
+ n energy or increased soreness.\n\n\nProgression & Guardrails:\n- Progres
+ sion: Start with the listed light loads. Hold or reduce while energy is l
+ ow. Only after all sets feel controlled at RPE 7 or lower and next-day re
+ covery is normal\, add repetitions first\, then the smallest available we
+ ight increment\; do not increase sets and load together. No maximal attem
+ pts or catch-up sessions. Prior-month recovery feedback: stop the session
+  if readiness worsens.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261217@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Mostly Easy Longer Run + Core
+DESCRIPTION:Overview:\nMacros: 3600 kcal\, 170 g protein\, 550 g carbs\, 1
+ 00 g fat\nMacro timing: 80-110 g carbs in the 2-3 hours before running\, 
+ 25-35 g protein after\, and another carb-heavy meal within 2 hours.\nCate
+ gory: long_run\nRun volume: 5 km\n\n\nAdjustments:\n- Reduced for prior-m
+ onth recovery feedback.\n\n\nWarm-Up:\n- Walk briskly for 5 minutes\, the
+ n ease into jogging.\n\n\nMain Work:\n- Run: Up to 5 km at conversational
+  RPE 2–3. Pace guide approximately 5:45–6:30/km only if effortless. S
+ low down\, take walk breaks or shorten to 3 km when energy is low. No har
+ d finish.\n- After 10–20 minutes\, stop rather than extend if breathing
+ \, energy or effort feels unusually difficult.\n- Continue only while eff
+ ort feels comfortable. Stop for unusual breathlessness\, chest discomfort
+ \, dizziness\, palpitations or disproportionate fatigue\; seek medical ad
+ vice rather than pushing through.\n\n\nOptional:\n- front plank 2 x 20 se
+ conds and gentle banded flutter kicks 2 x 10 per side. Mat and light elas
+ tic band only\; omit if legs or energy are not recovered.\n\n\nRun:\n- Pl
+ anned running volume: 5 km.\n\n\nFueling:\n- Hit daily macros\, keep prot
+ ein near target\, and place carbohydrates before and after training.\n\n\
+ nRecovery:\n- Walk for 5 minutes afterward and reassess later that day an
+ d the next morning.\n\n\nProgression & Guardrails:\n- Progression: Repeat
+  5 km until recovery is normal\, then add at most 1 km to a later longer 
+ run\, up to 8 km for this block. Do not chase pace or distance while tire
+ d.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261218@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Schedule adjustment
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 165 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: keep protein evenly split across meals and place m
+ ost carbs around activity.\nCategory: buffer\nRun volume: 0 km\n\n\nWarm-
+ Up:\n- 5-10 min easy movement\, joint prep\, and 2-3 gradual ramp sets be
+ fore loading.\n\n\nMain Work:\n- Schedule adjustment. The exact programme
+  assignment remains pending.\n\n\nFueling:\n- Hit daily macros\, keep pro
+ tein near target\, and place carbohydrates before and after training.\n\n
+ \nRecovery:\n- Sleep window stays 22:00-06:00\; add mobility if joints fe
+ el stiff.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261219@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Schedule adjustment
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 165 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: keep protein evenly split across meals and place m
+ ost carbs around activity.\nCategory: buffer\nRun volume: 0 km\n\n\nWarm-
+ Up:\n- 5-10 min easy movement\, joint prep\, and 2-3 gradual ramp sets be
+ fore loading.\n\n\nMain Work:\n- Schedule adjustment. The exact programme
+  assignment remains pending.\n\n\nFueling:\n- Hit daily macros\, keep pro
+ tein near target\, and place carbohydrates before and after training.\n\n
+ \nRecovery:\n- Sleep window stays 22:00-06:00\; add mobility if joints fe
+ el stiff.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261220@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Rest or Optional Easy Mobility
+DESCRIPTION:Overview:\nMacros: 3150 kcal\, 165 g protein\, 385 g carbs\, 1
+ 05 g fat\nMacro timing: keep protein evenly split across meals and place 
+ most carbs around activity.\nCategory: recovery\nRun volume: 0 km\n\n\nAd
+ justments:\n- Reduced for prior-month recovery feedback.\n\n\nWarm-Up:\n-
+  None required.\n\n\nMain Work:\n- Rest is the priority. Optional 10–15
+  minutes of gentle cat-cow\, open-book rotations\, ankle mobility and rel
+ axed stretching. Optional light band pull-aparts and flutter kicks\, neve
+ r to fatigue.\n\n\nFueling:\n- Hit daily macros\, keep protein near targe
+ t\, and place carbohydrates before and after training.\n\n\nRecovery:\n- 
+ Finish feeling fresher\; no make-up training.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hubert-training-20261221@training-calendar
+DTSTAMP:20261128T131247Z
+LAST-MODIFIED:20261128T131247Z
+SEQUENCE:1795871567
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Upper A — Controlled Session
+DESCRIPTION:Overview:\nMacros: 3350 kcal\, 175 g protein\, 455 g carbs\, 9
+ 5 g fat\nMacro timing: 35-45 g protein in 4 meals\, 40-70 g carbs before 
+ lifting\, and a protein-plus-carb meal after training.\nCategory: gym\nRu
+ n volume: 0 km\n\n\nAdjustments:\n- Reduced for prior-month recovery feed
+ back.\n\n\nWarm-Up:\n- Start with 5–10 minutes of easy movement\, then 
+ 2–3 gradual ramp sets before the first loaded compound. Reassess how yo
+ u feel after 10–20 minutes.\n\n\nCompound Lifts — rest 3–4 min betw
+ een sets:\n1. Bench press: 3 x 5\; RPE 5–6. · Planned load: 60 kg\n2. 
+ Chest-supported row: 2 x 8\; RPE 5–6. · Planned load: 30 kg\n3. Inclin
+ e dumbbell press: 2 x 8\; listed load is per hand\; RPE 5–6. · Planned
+  load: 20 kg\n4. Lat pulldown: 1 x 10\; RPE 5–6\; choose the nearest li
+ ghter machine increment. · Planned load: 45 kg\n5. Dumbbell shoulder pre
+ ss: 1 x 8\; listed load is per hand\; RPE 5–6. · Planned load: 16 kg\n
+ \n\nAccessories — rest 90–150 sec between sets:\n6. Tricep pulldown: 
+ 1 x 10\; RPE 5–6\; choose the nearest lighter machine increment. · Pla
+ nned load: 20 kg\n7. Hammer curls: 1 x 10 per side\; listed load is per h
+ and\; RPE 5–6. · Planned load: 12 kg\n\n\nSession Notes:\n- Session: 4
+ 5–60 minutes\; leave at least 4 repetitions in reserve. Shorten the ses
+ sion if needed. No failure sets or extra finishers.\n- Loads are conserva
+ tive starting caps\, not measured current strength. Use a lower available
+  machine increment or assistance where needed to keep the prescribed effo
+ rt.\n- Continue only while effort feels comfortable. Stop for unusual bre
+ athlessness\, chest discomfort\, dizziness\, palpitations or disproportio
+ nate fatigue\; seek medical advice rather than pushing through.\n\n\nFuel
+ ing:\n- Hit daily macros\, keep protein near target\, and place carbohydr
+ ates before and after training.\n\n\nRecovery:\n- Keep the next day comfo
+ rtable\; do not progress if the session causes an unusual drop in energy 
+ or increased soreness.\n\n\nProgression & Guardrails:\n- Progression: Sta
+ rt with the listed light loads. Hold or reduce while energy is low. Only 
+ after all sets feel controlled at RPE 7 or lower and next-day recovery is
+  normal\, add repetitions first\, then the smallest available weight incr
+ ement\; do not increase sets and load together. No maximal attempts or ca
+ tch-up sessions.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
